@@ -8,6 +8,8 @@ Limitations:
  * There is no way to determine what number the model will generate
  * There is visible noise and distortion on the generated images
 
+![Generated Images](/Images/Generated_images.png)
+
 ## Project Status
 
 The project was assigned as coursework and will not be extended further.
